@@ -176,7 +176,7 @@ export default function Home() {
       </div>
     </section>
 
-    <section className="w-full relative h-[400px] border bg-[#1F3262] z-50">
+    <section className="w-full relative h-[400px] bg-[#1F3262] z-50">
         <div className="lg:flex xl:flex gap-5">
           <div className="sm:w-full lg:w-[30%] xl:w-[30%]">
               <img className="" src="img/imagev1.png" width={"auto"} height={"auto"} alt="Image"  />
