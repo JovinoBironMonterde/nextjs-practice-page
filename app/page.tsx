@@ -176,8 +176,8 @@ export default function Home() {
       </div>
     </section>
 
-    <section className="w-full md:h-auto xl:h-[400px] bg-[#1F3262]">
-        <div className="lg:flex xl:flex gap-5 border-b">
+    <section className="w-full relative h-[400px] border bg-[#1F3262] z-50">
+        <div className="lg:flex xl:flex gap-5">
           <div className="sm:w-full lg:w-[30%] xl:w-[30%]">
               <img className="" src="img/imagev1.png" width={"auto"} height={"auto"} alt="Image"  />
           </div>
@@ -195,7 +195,7 @@ export default function Home() {
         </div>
     </section>
 
-    <section className="relative bg-white py-42 px-10">
+    <section className="relative bg-white py-42 px-10 z-20">
       <div className="container mx-auto">
          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 xl:grid-cols-5 gap-16 mb-5">
           <div className="text-center flex justify-center">
@@ -236,7 +236,7 @@ export default function Home() {
          </div>
          </div>
     </section>
-    <section className="w-full h-[200px] pt-60">
+    <section className="w-full relative h-[200px] pt-60 z-50">
       <div className="w-full conta relative bg-[#1F3262]">
         <img className="absolute -top-120 left-0 w-full" src="img/Footer_wave.png" width={"auto"} height={"auto"} alt="Image"  />
         <div className="container mx-auto">
